@@ -1,0 +1,80 @@
+.emi-calculator {
+  width: 100%;
+  max-width: 760px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.emi-calculator__header {
+  grid-column: 1 / -1;
+}
+
+.emi-calculator__header h1 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.emi-calculator__header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.emi-calculator__form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.emi-calculator__toggle {
+  display: flex;
+  background: #f3f4f6;
+  padding: 4px;
+  gap: 2px;
+}
+
+.emi-calculator__toggle button {
+  border: none;
+  background: transparent;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.emi-calculator__toggle button.is-active {
+  background: #fff;
+  color: #2563eb;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.emi-calculator__reset {
+  align-self: flex-start;
+  border: 1.5px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.emi-calculator__reset:hover {
+  background: #f3f4f6;
+}
+
+@media (max-width: 640px) {
+  .emi-calculator {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}
